@@ -20,5 +20,5 @@ We assume:
 - [Singularity](https://docs.sylabs.io/guides/2.6/user-guide/index.html)
 
 # License
-This project is licensed under the MIT License - see the LICENSE.md file for details
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details
 

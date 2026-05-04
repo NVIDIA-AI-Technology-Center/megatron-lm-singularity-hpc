@@ -14,6 +14,7 @@ We assume:
 
 # Playbooks
 - [Train a Decoder-only Small Model for Machine Translation on Leonardo](00-mt-slm.md), a guide to setup your singularity image, tokenize your data and running training of a Small Language Model (SML) for Machine Translation (MT).
+- [CLIP Pretraining on Leonardo](01-clip-mlm.md), a guide to train a CLIP dual-encoder model on domain-specific image-text data (ROCO radiology + Flickr30k) using Megatron-LM with weak scaling from 1 to 4 nodes.
 
 # References
 - [Megatron-LM](https://github.com/NVIDIA/Megatron-LM)

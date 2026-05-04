@@ -1,0 +1,17 @@
+# Energon Metadataset: ROCO (70%) + Flickr30k (30%)
+#
+# ROCO provides domain-specific medical image-caption pairs (radiology).
+# Flickr30k adds general-image diversity to prevent overfitting to one domain.
+# The 70/30 split keeps the training signal dominated by the target domain.
+#
+# Copy to $DATA_DIR/ and pass --data-path $DATA_DIR/roco_flickr30k.yaml
+# in the SLURM scripts.
+__module__: megatron.energon
+__class__: Metadataset
+splits:
+  train:
+    datasets:
+      - path: /path/to/clip_datasets/roco_energon   # <- set to your $DATA_DIR
+        weight: 0.7
+      - path: /path/to/clip_datasets/flickr30k_energon   # <- set to your $DATA_DIR
+        weight: 0.3
